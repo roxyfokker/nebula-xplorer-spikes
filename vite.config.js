@@ -34,6 +34,9 @@ export default defineConfig({
       storybookTest({
         configDir: path.join(dirname, '.storybook')
       })],
+      ssr: {
+      noExternal: ['gsap']
+    },
       test: {
         name: 'storybook',
         browser: {
