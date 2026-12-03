@@ -14,3 +14,6 @@
 <PartnersSection {organizations} />
 
 <MiniSatellite />
+<style>
+	
+</style>
